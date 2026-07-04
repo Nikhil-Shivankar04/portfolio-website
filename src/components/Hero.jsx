@@ -103,7 +103,7 @@ md:h-[320px]
             <div className="flex flex-col sm:flex-row justify-center md:justify-start gap-5 mt-8">
 
               <a
-                href="/resume.pdf"
+                href="/Nikhil_Shivankar_Resume.pdf"
                 target="_blank"
                 rel="noreferrer"
                className="w-full sm:w-auto px-8 py-3 bg-cyan-400 text-black font-semibold rounded-xl hover:scale-105 transition duration-300"
@@ -133,7 +133,7 @@ md:h-[320px]
               </a>
 
               <a
-                href="https://linkedin.com/in/nikhil-shivankar-b505ab230"
+                href="https://linkedin.com/in/nikhilshivankar"
                 target="_blank"
                 rel="noreferrer"
                 className="w-12 h-12 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-white hover:text-cyan-400 hover:border-cyan-400 hover:scale-110 transition-all duration-300"

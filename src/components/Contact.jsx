@@ -87,7 +87,7 @@ transition-all duration-300">
             <div className="flex gap-4 mt-10">
 
               <a
-                href="https://linkedin.com/in/nikhil-shivankar-b505ab230"
+                href="https://linkedin.com/in/nikhilshivankar"
                 target="_blank"
                 rel="noreferrer"
                 className="w-14 h-14 rounded-full bg-slate-800 flex items-center justify-center border border-slate-700 hover:border-cyan-400 hover:text-cyan-400 transition-all duration-300"
